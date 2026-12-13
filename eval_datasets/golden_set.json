@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "query": "Which microscopic air particles bypass respiratory defenses and enter the bloodstream?",
+    "expected_substring": "PM2.5 and PM10"
+  },
+  {
+    "id": "q2",
+    "query": "What happens when sulfur dioxide and nitrogen oxides mix with moisture in the sky?",
+    "expected_substring": "acid rain"
+  },
+  {
+    "id": "q3",
+    "query": "How does farm fertilizer runoff create oxygen-depleted dead zones in coastal waters?",
+    "expected_substring": "eutrophication"
+  },
+  {
+    "id": "q4",
+    "query": "Which illnesses spread when untreated urban sewage contaminates drinking water?",
+    "expected_substring": "cholera, typhoid, and dysentery"
+  },
+  {
+    "id": "q5",
+    "query": "What is the finely ground rock waste left behind by mining operations called?",
+    "expected_substring": "tailings"
+  },
+  {
+    "id": "q6",
+    "query": "How do unlined landfills contaminate nearby groundwater?",
+    "expected_substring": "toxic leachate"
+  },
+  {
+    "id": "q7",
+    "query": "What are the tiny industrial plastic pellets that contribute to microplastic pollution?",
+    "expected_substring": "nurdles"
+  },
+  {
+    "id": "q8",
+    "query": "Which chemical additives can leach out of ingested microplastics?",
+    "expected_substring": "phthalates and bisphenol A"
+  },
+  {
+    "id": "q9",
+    "query": "How do ships and seismic surveys interfere with whale and dolphin navigation?",
+    "expected_substring": "acoustic fog"
+  },
+  {
+    "id": "q10",
+    "query": "Why do baby sea turtles get disoriented at night near cities?",
+    "expected_substring": "crawl toward streetlights"
+  },
+  {
+    "id": "q11",
+    "query": "Why does heated cooling water discharged by power plants harm cold-water fish?",
+    "expected_substring": "warmer water holds less dissolved oxygen"
+  },
+  {
+    "id": "q12",
+    "query": "Which global agreement successfully phased out ozone-depleting CFCs?",
+    "expected_substring": "Montreal Protocol"
+  }
+]
